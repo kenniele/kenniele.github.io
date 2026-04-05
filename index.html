@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кирилл Поздоровкин — Go Developer</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="Кирилл Поздоровкин — Go-разработчик из Москвы. Биллинг, распределённые системы, Kubernetes.">
+    <meta property="og:title" content="Кирилл Поздоровкин — Go Developer">
+    <meta property="og:description" content="Go-разработчик из Москвы. Пишу сервисы биллинга, проектирую архитектуру. 650+ задач на LeetCode.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">KP</div>
+        <div class="preloader-bar"><div class="preloader-progress"></div></div>
+    </div>
+
+    <!-- Grain -->
+    <div class="grain"></div>
+
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">KP</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-ru="Обо мне" data-en="About">Обо мне</a>
+                <a href="#stack" class="nav-link" data-ru="Стек" data-en="Stack">Стек</a>
+                <a href="#experience" class="nav-link" data-ru="Опыт" data-en="Experience">Опыт</a>
+                <a href="#ideas" class="nav-link" data-ru="Идеи" data-en="Ideas">Идеи</a>
+                <a href="#reading" class="nav-link" data-ru="Читаю" data-en="Reading">Читаю</a>
+                <a href="#lifestyle" class="nav-link" data-ru="Жизнь" data-en="Lifestyle">Жизнь</a>
+                <a href="#contact" class="nav-link" data-ru="Контакт" data-en="Contact">Контакт</a>
+            </div>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#9790;</button>
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-links">
+            <a href="#about" class="mobile-link" data-ru="Обо мне" data-en="About">Обо мне</a>
+            <a href="#stack" class="mobile-link" data-ru="Стек" data-en="Stack">Стек</a>
+            <a href="#experience" class="mobile-link" data-ru="Опыт" data-en="Experience">Опыт</a>
+            <a href="#ideas" class="mobile-link" data-ru="Идеи" data-en="Ideas">Идеи</a>
+            <a href="#reading" class="mobile-link" data-ru="Читаю" data-en="Reading">Читаю</a>
+            <a href="#lifestyle" class="mobile-link" data-ru="Жизнь" data-en="Lifestyle">Жизнь</a>
+            <a href="#contact" class="mobile-link" data-ru="Контакт" data-en="Contact">Контакт</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">
+                <span class="badge-dot"></span>
+                <span data-ru="Go Developer @ RU-CENTER" data-en="Go Developer @ RU-CENTER">Go Developer @ RU-CENTER</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line reveal" data-ru="Кирилл Поздоровкин" data-en="Kirill Pozdorovkin">Кирилл Поздоровкин</span>
+                <span class="line reveal"><span class="gradient-text" id="typewriter"></span><span class="typewriter-cursor">|</span></span>
+            </h1>
+            <p class="hero-subtitle reveal" data-ru="Go-разработчик из Москвы. Пишу сервисы биллинга, проектирую архитектуру, решаю сложные задачи. 650+ задач на LeetCode." data-en="Go developer from Moscow. Building billing services, designing architecture, solving hard problems. 650+ LeetCode solutions.">
+                Go-разработчик из Москвы. Пишу сервисы биллинга, проектирую архитектуру, решаю сложные задачи. 650+ задач на LeetCode.
+            </p>
+            <div class="hero-cta reveal">
+                <a href="#experience" class="btn btn-primary">
+                    <span data-ru="Мой опыт" data-en="Experience">Мой опыт</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-ghost">
+                    <span data-ru="Связаться" data-en="Contact">Связаться</span>
+                </a>
+                <a href="resume.pdf" download class="btn btn-ghost btn-cv">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 2v8M8 10L4.5 6.5M8 10l3.5-3.5M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>CV</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-orb"></div>
+            <div class="hero-orb hero-orb--2"></div>
+            <div class="hero-orb hero-orb--3"></div>
+        </div>
+        <div class="scroll-indicator reveal">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span data-ru="Обо мне" data-en="About">Обо мне</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title reveal" data-ru="20 лет, Москва,<br>Go и <span class='gradient-text'>амбиции</span>" data-en="20 y.o., Moscow,<br>Go &amp; <span class='gradient-text'>ambition</span>">
+                        20 лет, Москва,<br>Go и <span class="gradient-text">амбиции</span>
+                    </h2>
+                    <p class="about-description reveal" data-ru="Go-разработчик в RU-CENTER, участник фонда «Поколение». Студент 3-го курса Финансового университета при Правительстве РФ, направление — программная инженерия." data-en="Go developer at RU-CENTER, member of the «Pokolenie» Foundation. 3rd year student at Financial University under the Government of the Russian Federation, majoring in Software Engineering.">
+                        Go-разработчик в RU-CENTER, участник фонда «Поколение». Студент 3-го курса Финансового университета при Правительстве РФ, направление — программная инженерия.
+                    </p>
+                    <p class="about-description reveal" data-ru="С 2022 года в коммерческой разработке. Сейчас изучаю system design и распределённые системы — строю фундамент для роста до Senior и выше." data-en="In commercial development since 2022. Currently studying system design and distributed systems — building a foundation to grow to Senior level and beyond.">
+                        С 2022 года в коммерческой разработке. Сейчас изучаю system design и распределённые системы — строю фундамент для роста до Senior и выше.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-count="650">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label" data-ru="Задач на LeetCode" data-en="LeetCode problems">Задач на LeetCode</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label" data-ru="Года в разработке" data-en="Years in development">Года в разработке</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-count="20">0</span>
+                        <span class="stat-suffix" data-ru="лет" data-en="y.o.">лет</span>
+                        <span class="stat-label" data-ru="Энергии и драйва" data-en="Energy & drive">Энергии и драйва</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span class="marquee-item">Go</span><span class="marquee-dot"></span>
+            <span class="marquee-item">PostgreSQL</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Kafka</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Kubernetes</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Docker</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Redis</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Helm</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Prometheus</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Grafana</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Oracle</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Sentry</span><span class="marquee-dot"></span>
+            <span class="marquee-item">System Design</span><span class="marquee-dot"></span>
+            <!-- duplicate for seamless loop -->
+            <span class="marquee-item">Go</span><span class="marquee-dot"></span>
+            <span class="marquee-item">PostgreSQL</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Kafka</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Kubernetes</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Docker</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Redis</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Helm</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Prometheus</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Grafana</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Oracle</span><span class="marquee-dot"></span>
+            <span class="marquee-item">Sentry</span><span class="marquee-dot"></span>
+            <span class="marquee-item">System Design</span><span class="marquee-dot"></span>
+        </div>
+    </div>
+
+    <!-- Stack -->
+    <section class="section section--dark" id="stack">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span data-ru="Стек" data-en="Stack">Стек</span>
+            </div>
+            <h2 class="section-title reveal" data-ru="Инструменты, на которых <span class='gradient-text'>строю</span>" data-en="Tools I <span class='gradient-text'>build</span> with">
+                Инструменты, на которых <span class="gradient-text">строю</span>
+            </h2>
+            <div class="stack-columns reveal">
+                <div class="stack-col">
+                    <h3 class="stack-col-title" data-ru="Основное" data-en="Core">Основное</h3>
+                    <div class="stack-pills">
+                        <span class="pill pill--primary"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="">Go</span>
+                        <span class="pill pill--primary"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</span>
+                        <span class="pill pill--primary"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="" class="pill-icon pill-icon--invert">Kafka</span>
+                    </div>
+                </div>
+                <div class="stack-col">
+                    <h3 class="stack-col-title" data-ru="Инфраструктура" data-en="Infrastructure">Инфраструктура</h3>
+                    <div class="stack-pills">
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="">Kubernetes</span>
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="">Docker</span>
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" alt="">Helm</span>
+                    </div>
+                </div>
+                <div class="stack-col">
+                    <h3 class="stack-col-title" data-ru="Мониторинг" data-en="Monitoring">Мониторинг</h3>
+                    <div class="stack-pills">
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" alt="">Prometheus</span>
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="">Grafana</span>
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sentry/sentry-original.svg" alt="">Sentry</span>
+                    </div>
+                </div>
+                <div class="stack-col">
+                    <h3 class="stack-col-title" data-ru="Данные" data-en="Data">Данные</h3>
+                    <div class="stack-pills">
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="">Oracle</span>
+                        <span class="pill"><img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="">Redis</span>
+                    </div>
+                </div>
+            </div>
+            <div class="stack-learning reveal">
+                <span class="stack-learning-label" data-ru="Изучаю сейчас" data-en="Learning now">Изучаю сейчас</span>
+                <div class="stack-pills">
+                    <span class="pill pill--outline">System Design</span>
+                    <span class="pill pill--outline">Distributed Systems</span>
+                    <span class="pill pill--outline">DDIA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span data-ru="Опыт" data-en="Experience">Опыт</span>
+            </div>
+            <h2 class="section-title reveal" data-ru="Где я <span class='gradient-text'>работаю</span>" data-en="Where I <span class='gradient-text'>work</span>">
+                Где я <span class="gradient-text">работаю</span>
+            </h2>
+            <div class="experience-timeline">
+                <div class="exp-card reveal">
+                    <div class="exp-period" data-ru="нояб. 2024 — н.в." data-en="Nov 2024 — present">нояб. 2024 — н.в.</div>
+                    <div class="exp-content">
+                        <h3 class="exp-role">Go Developer</h3>
+                        <p class="exp-company">RU-CENTER (nic.ru)</p>
+                        <p class="exp-desc" data-ru="Разработка и сопровождение платформы биллинга и операционного учёта — сервисов, которые обрабатывают финансовые потоки, тарификацию и расчёты для одного из крупнейших доменных регистраторов России. Проектирование архитектуры с нуля, написание переиспользуемых библиотек, работа с высоконагруженными транзакционными системами." data-en="Building and maintaining a billing and operational accounting platform — services handling financial flows, tarification, and calculations for one of Russia's largest domain registrars. Designing architecture from scratch, writing reusable libraries, working with high-load transactional systems.">
+                            Разработка и сопровождение платформы биллинга и операционного учёта — сервисов, которые обрабатывают финансовые потоки, тарификацию и расчёты для одного из крупнейших доменных регистраторов России. Проектирование архитектуры с нуля, написание переиспользуемых библиотек, работа с высоконагруженными транзакционными системами.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Go</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">K8s</span>
+                            <span class="tag">Kafka</span>
+                            <span class="tag">Prometheus</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-period" data-ru="2022 — 2024" data-en="2022 — 2024">2022 — 2024</div>
+                    <div class="exp-content">
+                        <h3 class="exp-role" data-ru="Коммерческая разработка" data-en="Commercial Development">Коммерческая разработка</h3>
+                        <p class="exp-desc" data-ru="Начало карьеры в коммерческой разработке. Рост от первых задач до самостоятельного проектирования сервисов." data-en="Career start in commercial development. Growth from first tasks to independently designing services.">
+                            Начало карьеры в коммерческой разработке. Рост от первых задач до самостоятельного проектирования сервисов.
+                        </p>
+                    </div>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-period" data-ru="2023 — н.в." data-en="2023 — present">2023 — н.в.</div>
+                    <div class="exp-content">
+                        <h3 class="exp-role" data-ru="Программная инженерия" data-en="Software Engineering">Программная инженерия</h3>
+                        <p class="exp-company" data-ru="Финансовый университет при Правительстве РФ" data-en="Financial University under the Government of the Russian Federation">Финансовый университет при Правительстве РФ</p>
+                        <p class="exp-desc" data-ru="3-й курс. Участник фонда «Поколение»." data-en="3rd year. Member of the «Pokolenie» Foundation.">
+                            3-й курс. Участник фонда «Поколение».
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ideas -->
+    <section class="section section--dark" id="ideas">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span data-ru="Идеи" data-en="Ideas">Идеи</span>
+            </div>
+            <h2 class="section-title reveal" data-ru="О чём <span class='gradient-text'>думаю</span>" data-en="What I'm <span class='gradient-text'>thinking</span> about">
+                О чём <span class="gradient-text">думаю</span>
+            </h2>
+            <div class="ideas-grid">
+                <div class="idea-card reveal">
+                    <div class="idea-number">01</div>
+                    <h3 class="idea-title" data-ru="AI Running Coach" data-en="AI Running Coach">AI Running Coach</h3>
+                    <p class="idea-desc" data-ru="Персональный AI-тренер для бега — адаптивные планы тренировок, анализ восстановления, интеграция с носимыми устройствами." data-en="Personal AI running coach — adaptive training plans, recovery analysis, wearable device integration.">
+                        Персональный AI-тренер для бега — адаптивные планы тренировок, анализ восстановления, интеграция с носимыми устройствами.
+                    </p>
+                </div>
+                <div class="idea-card reveal">
+                    <div class="idea-number">02</div>
+                    <h3 class="idea-title" data-ru="Второй мозг" data-en="Second Brain">Второй мозг</h3>
+                    <p class="idea-desc" data-ru="Система для захвата, организации и связывания мыслей, заметок и идей — персональная база знаний с AI-ассистентом." data-en="A system to capture, organize, and connect thoughts, notes, and ideas — a personal knowledge base with an AI assistant.">
+                        Система для захвата, организации и связывания мыслей, заметок и идей — персональная база знаний с AI-ассистентом.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Marquee -->
+    <div class="quote-marquee">
+        <div class="quote-track">
+            <span class="quote-text" data-ru="&laquo;Делай сложное простым, а простое — привычным&raquo;" data-en="&laquo;Make the complex simple, and the simple — habitual&raquo;">&laquo;Делай сложное простым, а простое — привычным&raquo;</span>
+            <span class="quote-sep">///</span>
+            <span class="quote-text" data-ru="&laquo;Делай сложное простым, а простое — привычным&raquo;" data-en="&laquo;Make the complex simple, and the simple — habitual&raquo;">&laquo;Делай сложное простым, а простое — привычным&raquo;</span>
+            <span class="quote-sep">///</span>
+            <span class="quote-text" data-ru="&laquo;Делай сложное простым, а простое — привычным&raquo;" data-en="&laquo;Make the complex simple, and the simple — habitual&raquo;">&laquo;Делай сложное простым, а простое — привычным&raquo;</span>
+            <span class="quote-sep">///</span>
+            <span class="quote-text" data-ru="&laquo;Делай сложное простым, а простое — привычным&raquo;" data-en="&laquo;Make the complex simple, and the simple — habitual&raquo;">&laquo;Делай сложное простым, а простое — привычным&raquo;</span>
+            <span class="quote-sep">///</span>
+        </div>
+    </div>
+
+    <!-- Reading -->
+    <section class="section section--dark" id="reading">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span data-ru="Читаю" data-en="Reading">Читаю</span>
+            </div>
+            <h2 class="section-title reveal" data-ru="Что формирует <span class='gradient-text'>мышление</span>" data-en="What shapes my <span class='gradient-text'>thinking</span>">
+                Что формирует <span class="gradient-text">мышление</span>
+            </h2>
+            <div class="reading-grid">
+                <div class="reading-card reveal">
+                    <div class="reading-emoji">&#128214;</div>
+                    <h3 class="reading-title">DDIA</h3>
+                    <p class="reading-author">Martin Kleppmann</p>
+                    <p class="reading-desc" data-ru="Библия распределённых систем. Основа для понимания баз данных, репликации, консенсуса." data-en="The distributed systems bible. Foundation for understanding databases, replication, consensus.">Библия распределённых систем. Основа для понимания баз данных, репликации, консенсуса.</p>
+                </div>
+                <div class="reading-card reveal">
+                    <div class="reading-emoji">&#128640;</div>
+                    <h3 class="reading-title">System Design Interview</h3>
+                    <p class="reading-author">Alex Xu</p>
+                    <p class="reading-desc" data-ru="Практический подход к проектированию масштабируемых систем." data-en="Practical approach to designing scalable systems.">Практический подход к проектированию масштабируемых систем.</p>
+                </div>
+                <div class="reading-card reveal">
+                    <div class="reading-emoji">&#9889;</div>
+                    <h3 class="reading-title">Go Blog & Wiki</h3>
+                    <p class="reading-author">Go Team</p>
+                    <p class="reading-desc" data-ru="Официальные паттерны, best practices, внутренности runtime." data-en="Official patterns, best practices, runtime internals.">Официальные паттерны, best practices, внутренности runtime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle -->
+    <section class="section" id="lifestyle">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span data-ru="Жизнь" data-en="Lifestyle">Жизнь</span>
+            </div>
+            <h2 class="section-title reveal" data-ru="За пределами <span class='gradient-text'>кода</span>" data-en="Beyond the <span class='gradient-text'>code</span>">
+                За пределами <span class="gradient-text">кода</span>
+            </h2>
+            <div class="lifestyle-grid">
+                <div class="lifestyle-card reveal">
+                    <div class="lifestyle-emoji">&#127939;</div>
+                    <h3 class="lifestyle-title" data-ru="Бег" data-en="Running">Бег</h3>
+                    <p class="lifestyle-desc" data-ru="Бегаю регулярно — для меня это не только спорт, но и способ думать и перезагружаться." data-en="I run regularly — it's not just sport, but a way to think and recharge.">
+                        Бегаю регулярно — для меня это не только спорт, но и способ думать и перезагружаться.
+                    </p>
+                </div>
+                <div class="lifestyle-card reveal">
+                    <div class="lifestyle-emoji">&#127468;&#127463;</div>
+                    <h3 class="lifestyle-title" data-ru="Английский" data-en="English">Английский</h3>
+                    <p class="lifestyle-desc" data-ru="Уровень B2, занимаюсь с репетитором еженедельно. Цель — свободная коммуникация в международных командах." data-en="B2 level, weekly sessions with a tutor. Goal — fluent communication in international teams.">
+                        Уровень B2, занимаюсь с репетитором еженедельно. Цель — свободная коммуникация в международных командах.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals -->
+    <section class="section section--dark" id="goals">
+        <div class="container goals-container">
+            <div class="goals-content reveal">
+                <div class="section-label">
+                    <span class="label-line"></span>
+                    <span data-ru="Вектор" data-en="Direction">Вектор</span>
+                </div>
+                <h2 class="section-title" data-ru="Go → Senior → <span class='gradient-text'>Staff</span>" data-en="Go → Senior → <span class='gradient-text'>Staff</span>">
+                    Go → Senior → <span class="gradient-text">Staff</span>
+                </h2>
+                <p class="goals-desc" data-ru="Углубление в Go, system design и распределённые системы. Долгосрочно — релокация в ЕС через магистратуру." data-en="Deepening Go expertise, system design, and distributed systems. Long-term — relocation to the EU via a Master's degree.">
+                    Углубление в Go, system design и распределённые системы. Долгосрочно — релокация в ЕС через магистратуру.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="section-label reveal">
+                    <span class="label-line"></span>
+                    <span data-ru="Контакт" data-en="Contact">Контакт</span>
+                </div>
+                <h2 class="section-title section-title--large reveal" data-ru="Давайте <span class='gradient-text'>свяжемся</span>" data-en="Let's <span class='gradient-text'>connect</span>">
+                    Давайте <span class="gradient-text">свяжемся</span>
+                </h2>
+                <p class="contact-desc reveal" data-ru="Открыт к предложениям, коллаборациям и обмену опытом." data-en="Open to opportunities, collaborations, and knowledge exchange.">
+                    Открыт к предложениям, коллаборациям и обмену опытом.
+                </p>
+                <div class="contact-links reveal">
+                    <a href="https://t.me/champxde" class="contact-link" target="_blank" rel="noopener">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.03-1.98 1.26-5.61 3.71-.53.37-1.01.55-1.44.54-.47-.01-1.38-.27-2.06-.49-.83-.27-1.49-.42-1.43-.88.03-.24.37-.49 1.02-.74 3.99-1.74 6.65-2.89 7.99-3.44 3.8-1.58 4.59-1.86 5.1-1.87.11 0 .37.03.54.17.14.12.18.28.2.45-.01.06.01.24 0 .38z"/></svg>
+                        <span class="contact-link-value">@champxde</span>
+                        <span class="contact-link-arrow">&nearr;</span>
+                    </a>
+                    <a href="mailto:kenniele@yandex.ru" class="contact-link">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <span class="contact-link-value">kenniele@yandex.ru</span>
+                        <span class="contact-link-arrow">&nearr;</span>
+                    </a>
+                    <a href="https://github.com/kenniele" class="contact-link" target="_blank" rel="noopener">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                        <span class="contact-link-value">kenniele</span>
+                        <span class="contact-link-arrow">&nearr;</span>
+                    </a>
+                    <a href="https://leetcode.com/u/kenniele/" class="contact-link" target="_blank" rel="noopener">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l.257.213a1.38 1.38 0 0 0 1.95-.003c.54-.54.543-1.414.005-1.955a5.563 5.563 0 0 0-.644-.53 5.847 5.847 0 0 0-1.645-.777zM20.5 11.992a1.38 1.38 0 0 0-1.373 1.38v.27h-5.905a1.38 1.38 0 1 0 0 2.76h5.905v.27c0 .76.616 1.38 1.373 1.38s1.373-.62 1.373-1.38v-3.3c0-.76-.616-1.38-1.373-1.38z"/></svg>
+                        <span class="contact-link-value">650+ solved</span>
+                        <span class="contact-link-arrow">&nearr;</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-copy">&copy; 2026 Кирилл Поздоровкин</span>
+            <span class="footer-made" data-ru="Москва" data-en="Moscow">Москва</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
